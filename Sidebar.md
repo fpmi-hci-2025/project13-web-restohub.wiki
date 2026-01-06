@@ -1,0 +1,7 @@
+* [Home](Home)
+* [Localization](Localization)
+* [Profile & Settings](Profile-and-Settings)
+* [Restaurants & Menu](Restaurants-and-Menu)
+* [Cart & Checkout](Cart-and-Checkout)
+* [Orders & Tracking](Orders-and-Tracking)
+* [Admin Panel](Admin-Panel)
