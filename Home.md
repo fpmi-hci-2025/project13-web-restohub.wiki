@@ -2,7 +2,7 @@
 
 RestoHub is a food delivery and restaurant discovery web application. Users can browse restaurants, build an order from a restaurant menu, manage delivery addresses and payment methods, and track order status. An admin panel (ActiveAdmin) is provided for managing restaurants, dishes, orders, and users.
 
-![Landing page (EN)](images/landing-en.png)
+<img width="1280" height="747" alt="landing-en" src="https://github.com/user-attachments/assets/936c4b09-037b-47cb-88d7-5585038744a9" />
 
 ## Key features
 
