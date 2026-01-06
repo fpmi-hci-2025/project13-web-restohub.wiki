@@ -23,4 +23,4 @@ A user can create, edit, delete, and set a default delivery address.
 
 Users can store payment methods and set a default card for checkout.
 
-![profile](https://github.com/user-attachments/assets/bc67d866-07d5-4ea9-9ac1-23091cacafdd)
+![addresses](https://github.com/user-attachments/assets/1bed32d4-0f71-44f4-8d00-30390d3c3294)
