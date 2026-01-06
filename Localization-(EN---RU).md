@@ -2,14 +2,13 @@
 
 RestoHub supports multiple locales. The language switcher is available in the top navigation bar.
 
-![language-switch](https://github.com/user-attachments/assets/33760bdf-be1e-4146-969f-6a02fe566094)
-
+<img width="1280" height="747" alt="landing-en" src="https://github.com/user-attachments/assets/c8bdaed7-b50b-4994-a4fd-afdc12393446" />
 ## English UI
 
-<img width="1280" height="747" alt="landing-en" src="https://github.com/user-attachments/assets/bb1983c2-b588-451e-96aa-eabb4d766f08" />
+<img width="1280" height="747" alt="landing-en" src="https://github.com/user-attachments/assets/2072a036-ed0b-4f15-b18f-dbc22cbe89c5" />
 
 ## Russian UI
 
-![landing-ru](https://github.com/user-attachments/assets/a0e4fc0e-50ce-4789-a500-467da94ab604)
+![language-switch](https://github.com/user-attachments/assets/2138bd4c-43bb-4c11-a414-5d0c06110ef8)
 
 > Routes are locale-scoped (e.g. `/en/...`, `/ru/...`) and fall back to the default locale when not provided.
